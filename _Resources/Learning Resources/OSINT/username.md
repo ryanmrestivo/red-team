@@ -19,7 +19,7 @@
 | Snapdex | http://snapdex.com |
 | Spokeo | https://www.spokeo.com/ |
 | Thatsthem | https://thatsthem.com/ |
-| Usersearch | https://usersearch.org/ |
+| UserSearch | https://usersearch.com/ |
 | Webmii | https://webmii.com/ |
 | Yasni | http://www.yasni.com/ |
 | Zabasearch | https://www.zabasearch.com/ |
